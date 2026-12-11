@@ -1,13 +1,18 @@
-import { Header } from './components/Header';
+import { Route, Routes } from 'react-router-dom';
+import { Layout } from './components/Layout';
+import { CatalogPage } from './pages/CatalogPage';
+import { NotFoundPage } from './pages/NotFoundPage';
+import { CartProvider } from './state/cartState';
 
 export function App() {
   return (
-    <>
-      <Header />
-      <main className="page">
-        <h1 className="page__title">Каталог скоро появится</h1>
-        <p>Здесь будут книги, поиск и корзина.</p>
-      </main>
-    </>
+    <CartProvider>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<CatalogPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Route>
+      </Routes>
+    </CartProvider>
   );
 }
