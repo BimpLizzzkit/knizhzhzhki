@@ -1,0 +1,96 @@
+:root {
+  /* Палитра пчелы: мёд, тёмный шоколад, полоски */
+  --honey: #ffc72c;
+  --honey-soft: #ffe27a;
+  --page: #fff6d6;
+  --surface: #ffffff;
+  --ink: #301f00;
+  --muted: #6b5230;
+  --stripe: #a14705;
+  --line: #e8d18a;
+  --danger: #a8281c;
+
+  --radius: 8px;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-head: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 16px/1.5 var(--font-body);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-head);
+  line-height: 1.25;
+}
+
+p {
+  margin: 0 0 0.5rem;
+}
+
+a {
+  color: var(--stripe);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.header {
+  background: var(--honey);
+  border-bottom: 4px solid var(--ink);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+}
+
+.header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.header__logo {
+  display: block;
+  width: auto;
+  height: 48px;
+}
+
+.header__name {
+  font: 800 1.6rem var(--font-head);
+  letter-spacing: 0.01em;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.page__title {
+  font-size: 1.75rem;
+}
