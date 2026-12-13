@@ -22,6 +22,7 @@ export function Header() {
             Корзина
             <span className="header__count">{summary.count}</span>
           </NavLink>
+          <NavLink to="/orders">Мои заказы</NavLink>
         </nav>
       </div>
     </header>
